@@ -1,0 +1,137 @@
+[
+  {
+    "titulo": "Cien años de soledad",
+    "autor": "Gabriel García Márquez",
+    "disponible": true
+  },
+  {
+    "titulo": "Don Quijote de la Mancha",
+    "autor": "Miguel de Cervantes",
+    "disponible": true
+  },
+  {
+    "titulo": "1984",
+    "autor": "George Orwell",
+    "disponible": true
+  },
+  {
+    "titulo": "Orgullo y prejuicio",
+    "autor": "Jane Austen",
+    "disponible": true
+  },
+  {
+    "titulo": "Crimen y castigo",
+    "autor": "Fiódor Dostoyevski",
+    "disponible": true
+  },
+  {
+    "titulo": "Rayuela",
+    "autor": "Julio Cortázar",
+    "disponible": true
+  },
+  {
+    "titulo": "El gran Gatsby",
+    "autor": "F. Scott Fitzgerald",
+    "disponible": true
+  },
+  {
+    "titulo": "Matar a un ruiseñor",
+    "autor": "Harper Lee",
+    "disponible": true
+  },
+  {
+    "titulo": "La Odisea",
+    "autor": "Homero",
+    "disponible": true
+  },
+  {
+    "titulo": "Ulises",
+    "autor": "James Joyce",
+    "disponible": true
+  },
+  {
+    "titulo": "La metamorfosis",
+    "autor": "Franz Kafka",
+    "disponible": true
+  },
+  {
+    "titulo": "El extranjero",
+    "autor": "Albert Camus",
+    "disponible": true
+  },
+  {
+    "titulo": "Fahrenheit 451",
+    "autor": "Ray Bradbury",
+    "disponible": true
+  },
+  {
+    "titulo": "Madame Bovary",
+    "autor": "Gustave Flaubert",
+    "disponible": true
+  },
+  {
+    "titulo": "Pedro Páramo",
+    "autor": "Juan Rulfo",
+    "disponible": true
+  },
+  {
+    "titulo": "El amor en los tiempos del cólera",
+    "autor": "Gabriel García Márquez",
+    "disponible": true
+  },
+  {
+    "titulo": "En busca del tiempo perdido",
+    "autor": "Marcel Proust",
+    "disponible": true
+  },
+  {
+    "titulo": "El retrato de Dorian Gray",
+    "autor": "Oscar Wilde",
+    "disponible": true
+  },
+  {
+    "titulo": "Hamlet",
+    "autor": "William Shakespeare",
+    "disponible": false
+  },
+  {
+    "titulo": "La casa de los espíritus",
+    "autor": "Isabel Allende",
+    "disponible": true
+  },
+  {
+    "titulo": "El viejo y el mar",
+    "autor": "Ernest Hemingway",
+    "disponible": true
+  },
+  {
+    "titulo": "Los miserables",
+    "autor": "Victor Hugo",
+    "disponible": true
+  },
+  {
+    "titulo": "El guardián entre el centeno",
+    "autor": "J.D. Salinger",
+    "disponible": true
+  },
+  {
+    "titulo": "Moby Dick",
+    "autor": "Herman Melville",
+    "disponible": true
+  },
+  {
+    "titulo": "La sombra del viento",
+    "autor": "Carlos Ruiz Zafón",
+    "disponible": true
+  },
+  {
+    "titulo": "Los cuatro senderos del Yoga",
+    "autor": "Swami Prabhupada",
+    "disponible": true
+  },
+  {
+    "titulo": "Ensayitos",
+    "autor": "Ralph Waldo Emerson",
+    "disponible": false
+  }
+]
